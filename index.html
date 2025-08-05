@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechInsights Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">TechInsights</div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#articles">Articles</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div id="home-view">
+                <section class="hero">
+                    <h1>Welcome to TechInsights</h1>
+                    <p>Discover the latest trends, insights, and innovations in technology. Stay ahead of the curve with our expert analysis and in-depth articles.</p>
+                </section>
+
+                <section class="articles-grid">
+                    <article class="article-card" data-article="1">
+                        <img src="images/healthcare.jpg" alt="AI in Healthcare" class="article-image">
+                        <div class="article-content-wrapper">
+                            <div class="article-meta">
+                                <span class="article-date">July 28, 2025</span>
+                                <span class="article-author">By Sarah Johnson</span>
+                            </div>
+                            <h3>The Future of Artificial Intelligence in Healthcare</h3>
+                            <p class="article-preview">Exploring how AI is revolutionizing medical diagnosis, treatment planning, and patient care. From machine learning algorithms that can detect diseases earlier than human doctors to AI-powered surgical robots...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="article-card" data-article="2">
+                        <img src="images/quantum.jpg" alt="Quantum Computing" class="article-image">
+                        <div class="article-content-wrapper">
+                            <div class="article-meta">
+                                <span class="article-date">July 25, 2025</span>
+                                <span class="article-author">By Michael Chen</span>
+                            </div>
+                            <h3>Quantum Computing: Breaking the Barriers</h3>
+                            <p class="article-preview">A deep dive into quantum computing technology and its potential to solve complex problems that are impossible for classical computers. We explore recent breakthroughs and what they mean for the future...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="article-card" data-article="3">
+                        <img src="images/sustainable.jpg" alt="Sustainable Technology" class="article-image">
+                        <div class="article-content-wrapper">
+                            <div class="article-meta">
+                                <span class="article-date">July 22, 2025</span>
+                                <span class="article-author">By Emma Rodriguez</span>
+                            </div>
+                            <h3>Sustainable Tech: Green Solutions for Tomorrow</h3>
+                            <p class="article-preview">How technology companies are leading the charge in environmental sustainability. From renewable energy data centers to biodegradable electronics, discover the innovations shaping our eco-friendly future...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+                </section>
+            </div>
+
+            <div id="article-page" class="article-page">
+                <div class="article-page-header">
+                    <div class="article-page-nav">
+                        <button class="back-btn" onclick="closePage()">← Back</button>
+                        <div class="page-logo">TechInsights</div>
+                        <button class="share-btn" onclick="shareArticle()">Share</button>
+                    </div>
+                </div>
+                
+                <div class="container">
+                    <div id="article-content" class="article-detail">
+                        <!-- Article content will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 TechInsights. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="" title="Twitter">T</a>
+                    <a href="" title="LinkedIn">in</a>
+                    <a href="" title="GitHub">G</a>
+                    <a href="" title="Email">@</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
